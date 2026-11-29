@@ -1,0 +1,5 @@
+name: "long_task"
+title: "Long and Multi-Session Tasks"
+description: "Use for work that spans sessions or many steps: keep a STATE.md with done-when criteria and a checklist, and resume from it."
+category: "Work and knowledge"
+include_in_prompt: true

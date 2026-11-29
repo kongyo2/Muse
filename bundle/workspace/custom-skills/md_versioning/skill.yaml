@@ -1,0 +1,5 @@
+name: "md_versioning"
+title: "Version History for Standing Files (mdgit)"
+description: "Use when editing, reviewing or restoring standing files, memory notes, custom skills or task state, or when asked what changed. Git history via mdgit.sh."
+category: "Work and knowledge"
+include_in_prompt: true
