@@ -17,6 +17,7 @@ Meta のパーソナルエージェント Muse 向けの常駐ファイルとカ
 | `HEARTBEAT.md` | ハートビートごとの処理（履歴のスナップショット、進行中の作業の継続） |
 | `workspace/custom-skills/long_task/` | 長い作業を状態ファイルで管理するスキル |
 | `workspace/custom-skills/md_versioning/` | 常駐ファイルの履歴を扱うスキルと、スクリプト `mdgit.sh` |
+| `workspace/custom-skills/memory_dreaming/` | 記憶ファイルをユーザーの発言やツールの結果と照らし合わせて直すスキルと、スクリプト `dream.py` |
 
 ## 導入
 

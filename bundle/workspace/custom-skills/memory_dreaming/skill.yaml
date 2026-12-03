@@ -1,0 +1,5 @@
+name: "memory_dreaming"
+title: "Memory Dreaming"
+description: "Use when the user asks you to dream or to review, tidy or correct your memory, or when a scheduled dreaming run starts: check memory lines against the user's own words, fix wrong or outdated ones, merge duplicates without losing detail and record every change."
+category: "Work and knowledge"
+include_in_prompt: true
