@@ -18,6 +18,7 @@ Meta のパーソナルエージェント Muse 向けの常駐ファイルとカ
 | `workspace/custom-skills/long_task/` | 長い作業を状態ファイルで管理するスキル |
 | `workspace/custom-skills/md_versioning/` | 常駐ファイルの履歴を扱うスキルと、スクリプト `mdgit.sh` |
 | `workspace/custom-skills/memory_dreaming/` | 記憶ファイルをユーザーの発言やツールの結果と照らし合わせて直すスキルと、スクリプト `dream.py` |
+| `workspace/custom-skills/llm_advisor/` | 外部の LLM（OpenAI 互換または Anthropic 互換の API）に助言を求めるスキルと、スクリプト `advisor.py` |
 
 ## 導入
 

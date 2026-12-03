@@ -1,0 +1,26 @@
+{
+  "default": "example-openai",
+  "max_calls_per_session": 3,
+  "max_brief_chars": 40000,
+  "advisors": {
+    "example-openai": {
+      "protocol": "openai",
+      "connection": "custom.<slug>",
+      "base_url": "<https://api.example.com/v1>",
+      "model": "<model ID>",
+      "max_tokens": 8000,
+      "timeout_seconds": 300,
+      "note": "<Provider and model, verified with ping on YYYY-MM-DD>"
+    },
+    "example-anthropic": {
+      "protocol": "anthropic",
+      "connection": "custom.<other-slug>",
+      "base_url": "<https://api.example.org>",
+      "model": "<model ID>",
+      "max_tokens": 16000,
+      "timeout_seconds": 600,
+      "stream": true,
+      "note": "<Provider and model, verified with ping on YYYY-MM-DD>"
+    }
+  }
+}
