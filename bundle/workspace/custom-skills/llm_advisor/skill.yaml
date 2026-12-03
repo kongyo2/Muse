@@ -1,0 +1,5 @@
+name: "llm_advisor"
+title: "LLM Advisor"
+description: "Get advice from an outside LLM through an OpenAI-compatible or Anthropic-compatible API when a task is stuck, before committing on a hard task, or when the user wants a second opinion, and add or change advisor models."
+category: "Work and knowledge"
+include_in_prompt: true
