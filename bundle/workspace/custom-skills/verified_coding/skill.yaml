@@ -1,0 +1,5 @@
+name: "verified_coding"
+title: "Verified Coding"
+description: "Load before the first edit whenever the user asks Muse to write, fix, debug, change, refactor, test or review code, scripts or a repository, so the work ends with each requirement proven by checks Muse ran after its last edit and a report that separates done from not done."
+category: "Work and knowledge"
+include_in_prompt: true
